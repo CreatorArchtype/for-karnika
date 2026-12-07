@@ -104,7 +104,7 @@ textarea{display:block;width:100%;margin-top:8px;min-height:180px;resize:vertica
 .reply .copy:hover{background:#f03a51}
 .reply .clear{background:transparent;color:#ffd7dc;border:1px solid #8a2a38}
 .status{font-size:15px;color:#ffd7dc;min-height:1.4em}
-footer{background:var(--ox);color:#e7a9b1;font-size:14px;border-top:1px solid #5a1220;padding-block:24px}
+footer{background:var(--ox);color:#e7a9b1;font-size:14px;border-top:1px solid #5a1220;padding-block:24px 104px}
 
 @media(max-width:860px){
 .only .wrap,.letterbox{grid-template-columns:minmax(0,1fr)}
@@ -152,3 +152,10 @@ body:has(textarea:focus) .nav{opacity:0;pointer-events:none}
 @media(max-width:600px){.music{padding:0 8px}.music .txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 @media(prefers-reduced-motion:reduce){.music{animation:none}.music:active{transform:none}}
 @media(prefers-reduced-transparency:reduce){.music,.music:hover{background:#3d0710;-webkit-backdrop-filter:none;backdrop-filter:none}}
+
+/* reply: sending and sent states */
+.btn:disabled{opacity:.7;cursor:progress}
+.status.err{color:#ffb3bd;font-weight:600}
+.sent{margin-top:28px;padding:22px 24px;border-radius:8px;background:var(--ox2);border:1px solid #8a2a38}
+.sent-head{font-weight:600;color:#fff1f2}
+.sent blockquote{margin:12px 0 18px;padding-left:14px;border-left:3px solid var(--scar);color:#ffe4e7;white-space:pre-wrap;overflow-wrap:anywhere}
