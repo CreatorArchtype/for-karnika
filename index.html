@@ -125,7 +125,7 @@ html{scroll-behavior:auto}
 .btn:active,.chip:active,.seal:active{transform:none}}
 @media(prefers-contrast:more){.sheet,textarea,.chip{border-width:2px}}
 /* floating scroll control: down to the next section, up to the top at the end */
-.nav{position:fixed;z-index:20;right:max(20px,env(safe-area-inset-right,0px));bottom:max(20px,env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px 0 8px;border-radius:999px;border:1px solid rgba(255,215,220,.35);background:rgba(61,7,16,.74);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);color:#ffe4e7;font:inherit;font-size:15px;font-weight:600;letter-spacing:.01em;cursor:pointer;transition:transform .1s ease-out,opacity .25s,background .2s}
+.nav{position:fixed;z-index:2147483000;left:50%;translate:-50% 0;bottom:max(24px,env(safe-area-inset-bottom,0px));box-shadow:0 4px 16px rgba(30,0,6,.35);display:flex;align-items:center;gap:10px;min-height:52px;padding:0 18px 0 8px;border-radius:999px;border:1px solid rgba(255,215,220,.35);background:rgba(61,7,16,.74);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);color:#ffe4e7;font:inherit;font-size:15px;font-weight:600;letter-spacing:.01em;cursor:pointer;transition:transform .1s ease-out,opacity .25s,background .2s}
 .nav:hover{background:rgba(86,12,24,.86)}
 .nav:active{transform:scale(.96)}
 .nav:focus-visible{outline:3px solid var(--blush);outline-offset:3px}
