@@ -7,11 +7,11 @@ import { Reply } from './components/Reply.jsx';
 import { ScrollNav } from './components/ScrollNav.jsx';
 import { MusicButton } from './components/MusicButton.jsx';
 import { useMusic } from './useMusic.js';
-import { musicParts } from './music.js';
+import { musicUrl } from './music.js';
 
 export function App() {
   const [opened, setOpened] = useState(false);
-  const music = useMusic(musicParts);
+  const music = useMusic(musicUrl);
 
   // Music starts on the click; the rest of the page arrives once the letter is out.
   const reveal = useCallback(() => setOpened(true), []);
