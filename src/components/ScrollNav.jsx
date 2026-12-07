@@ -38,7 +38,7 @@ export function ScrollNav() {
   const go = () => {
     const behavior = scrollBehavior();
     if (atEnd) { scrollTo({ top: 0, behavior }); return; }
-    const parts = [...document.querySelectorAll('header.hero, main > section')];
+    const parts = [...document.querySelectorAll('.cover, main > section')];
     const next = parts.find((el) => el.getBoundingClientRect().top > 12);
     if (next) next.scrollIntoView({ behavior, block: 'start' });
     else scrollTo({ top: document.documentElement.scrollHeight, behavior });
