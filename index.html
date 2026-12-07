@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>For Karnika</title>
-<meta name="claude:search" content="A personal apology letter page in deep shades of red. A sealed envelope with a wax seal opens to reveal a letter, followed by a plain statement of what went wrong and what is true, a space to write back and copy a reply, and a floating button that steps down through the sections and returns to the top. Feels like a handwritten note or love letter.">
+<meta name="claude:search" content="A personal apology letter page in deep shades of red. A sealed envelope with a wax seal opens to reveal a letter, followed by a plain statement of what went wrong and what is true, photos of the two of them, a space to write back and copy a reply, and a floating button that steps down through the sections and returns to the top. Feels like a handwritten note or love letter.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
@@ -61,7 +61,10 @@ h1{font-size:clamp(44px,6.4vw,80px);letter-spacing:-.035em}
 .open .seal{opacity:0;pointer-events:none}
 
 /* letter */
-.letter .wrap{max-width:720px}
+.letter .wrap{max-width:1140px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start}
+.photo{margin:0;border-radius:8px;overflow:hidden;background:var(--line)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.letter .photo{position:sticky;top:24px;aspect-ratio:3/4}
 .sheet{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:clamp(28px,6vw,64px)}
 .sheet p{margin-top:1.1em;font-size:clamp(17px,1.5vw,19px);line-height:1.7}
 .sheet .to{margin:0;font-weight:600;font-size:22px;letter-spacing:-.01em}
@@ -70,7 +73,8 @@ h1{font-size:clamp(44px,6.4vw,80px);letter-spacing:-.035em}
 
 /* the one line */
 .only{background:var(--crim);color:#fff3f4}
-.only .wrap{max-width:980px}
+.only .wrap{max-width:1140px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center}
+.only .photo{aspect-ratio:3/4;background:#7d0e20}
 .only p{font-size:clamp(30px,4.6vw,58px);font-weight:700;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
 .only p+p{margin-top:24px;font-size:clamp(18px,1.6vw,21px);font-weight:500;letter-spacing:0;color:var(--blush);line-height:1.5}
 
@@ -82,6 +86,10 @@ h1{font-size:clamp(44px,6.4vw,80px);letter-spacing:-.035em}
 .col li svg{margin-top:4px}
 .wrongc li svg{color:var(--mute)}
 .truec li svg{color:var(--scar)}
+
+/* the two of us, full width */
+.us{padding:0;background:var(--ox)}
+.us img{display:block;width:100%;height:clamp(300px,52vw,640px);object-fit:cover;object-position:50% 40%}
 
 /* reply */
 .reply{background:var(--ox);color:#fff1f2}
@@ -101,7 +109,9 @@ textarea{display:block;width:100%;margin-top:8px;min-height:180px;resize:vertica
 footer{background:var(--ox);color:#e7a9b1;font-size:14px;border-top:1px solid #5a1220;padding-block:24px}
 
 @media(max-width:860px){
-.hero .wrap{grid-template-columns:minmax(0,1fr)}
+.hero .wrap,.letter .wrap,.only .wrap{grid-template-columns:minmax(0,1fr)}
+.letter .photo{position:static;max-width:520px}
+.only .photo{order:2;max-width:520px}
 .lede{max-width:none}
 .stage{padding-top:34%}}
 @media(max-width:600px){
@@ -171,13 +181,17 @@ body:has(textarea:focus) .nav{opacity:0;pointer-events:none}
         <p>Please never say again that you are an option to me. You are the only one who mattered to me, then and now.</p>
         <p class="sign">Amaan<small>I mean every word of this.</small></p>
       </article>
+      <figure class="photo"><img src="photos/p3.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="You, standing in a gallery looking at the paintings on the wall"></figure>
     </div>
   </section>
 
   <section class="band only" aria-label="The one thing I need you to know">
     <div class="wrap">
+      <figure class="photo"><img src="photos/p1.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Our hands, held tightly together"></figure>
+      <div>
       <p>You are not an option to me. You are the only one who mattered, at that point and now.</p>
       <p>Please don't ever say that about yourself again.</p>
+      </div>
     </div>
   </section>
 
@@ -195,6 +209,10 @@ body:has(textarea:focus) .nav{opacity:0;pointer-events:none}
         </div>
       </div>
     </div>
+  </section>
+
+  <section class="us" aria-label="A photo of the two of us">
+    <img src="photos/p2.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="The two of us sitting side by side at dinner">
   </section>
 
   <section class="band reply" aria-labelledby="replyTitle">
