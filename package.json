@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "photos": "python3 -I scripts/make_photos.py",
-    "music": "sh scripts/make_music.sh"
+    "music": "python3 -I scripts/make_music.py"
   },
   "dependencies": {
     "react": "^19.3.1",

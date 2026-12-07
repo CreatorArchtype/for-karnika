@@ -6,6 +6,8 @@ React + Vite version of the apology page.
 - Photos: put source JPEGs in `assets-src/` and run `npm run photos`. It writes
   responsive WebP sizes and tiny blurred previews to `src/assets/photos/`
   and strips all photo metadata (including GPS).
-- Music: `npm run music -- /path/to/song.flac` (or .wav / .aiff / ALAC .m4a).
-  It refuses lossy files, converts to lossless 16-bit WAV in `src/assets/music/`,
-  and the song starts when the seal is pressed. No file there means no sound.
+- Music: `npm run music -- /path/to/song.wav` (or .flac / .aiff / ALAC .m4a).
+  It refuses lossy files and writes lossless WAV pieces to `src/assets/music/`
+  (a short first piece, then pieces under 25 MB). The page plays them back to
+  back with Web Audio, gapless, starting when the seal is pressed.
+  Current song: `1975.wav` from the Logic project in `Assets/1974.logicx`.
